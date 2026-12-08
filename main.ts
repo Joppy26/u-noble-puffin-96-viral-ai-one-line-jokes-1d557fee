@@ -9,7 +9,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const JOKE =
-  "My AI assistant is so confident it will explain, in perfect detail, something it invented five seconds ago.";
+  "My AI assistant is so confident it explains, in perfect detail, things it invented five seconds ago.";
 
 const outputDir = process.argv[2] ?? "/output";
 mkdirSync(outputDir, { recursive: true });
